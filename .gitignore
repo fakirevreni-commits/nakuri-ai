@@ -1,0 +1,34 @@
+﻿# Environment
+.env
+
+# Dependencies
+node_modules/
+
+# Database
+nakuri.db
+*.db
+users.json.migrated
+
+# Logs
+*.log
+server.*.log
+
+# Temp & Uploads
+downloads/
+temp/
+uploads/
+
+# Test files
+test*.json
+test*.mp4
+login.json
+register.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
