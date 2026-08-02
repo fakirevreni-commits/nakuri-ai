@@ -1,0 +1,22 @@
+{
+  "name": "nakuri-downloader",
+  "version": "1.0.0",
+  "description": "NAKURİDOWNLOADER - Video indirme ve düzenleme aracı",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^1.4.5-lts.1",
+    "playwright": "^1.62.0",
+    "uuid": "^11.1.1"
+  }
+}
